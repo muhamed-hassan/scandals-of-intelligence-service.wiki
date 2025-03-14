@@ -1,4 +1,4 @@
-### [Nasty examples](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--):
+# [Nasty examples](https://github.com/muhamed-hassan/self-care/wiki/Life-Advice#warning--):
 
 * spying on mobiles to hear what goes around in a certain perimeter, if a strange pitch get your mobile number and wants to play [a whores game](https://www.youtube.com/watch?v=qIusDuoCFes).
 
