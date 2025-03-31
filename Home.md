@@ -11,6 +11,8 @@
 
 ***
 
+The [corrupted officers ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://en.wikipedia.org/wiki/Mercenary) do political assassinations for personal gains.
+
 A produced software should be useful to the society utilizing its given services to users regardless of their type.
 
 Any software that is made for spying/hacking purposes whether on mobile or computer shall be vanished along with the [terrorists (mercenaries)](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots) who are using them whether inside a governmental entities or economical entities or even for personal usage.
