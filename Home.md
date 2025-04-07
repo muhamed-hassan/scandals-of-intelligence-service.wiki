@@ -48,3 +48,6 @@ Any kind of illegal unauthorized unacceptable surveillance by the law. Old schoo
 
 # [Uneducated savage dogs](https://github.com/muhamed-hassan/scandals-of-intelligence-service/wiki/Uneducated-savage-dogs)
 
+***
+
+![shoot-photo-bloody-hands-727724](https://github.com/user-attachments/assets/5d1fd505-1988-4c35-8aa4-8e6a3d9d1b76)
