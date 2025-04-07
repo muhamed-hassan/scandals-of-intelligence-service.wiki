@@ -51,3 +51,17 @@ Any kind of illegal unauthorized unacceptable surveillance by the law. Old schoo
 ***
 
 ![shoot-photo-bloody-hands-727724](https://github.com/user-attachments/assets/5d1fd505-1988-4c35-8aa4-8e6a3d9d1b76)
+
+![corruption asp-final-2a40b4f26fe84ebe9684313827ce7817](https://github.com/user-attachments/assets/b4753aae-0e9e-483c-b855-ba51894a47a1)
+
+![ftcms_c18ae458-95d7-4a53-a641-879b4e5124ab](https://github.com/user-attachments/assets/828e27d0-39c5-4ce0-b586-fa44afc3fc17)
+
+![GettyImages_587169617](https://github.com/user-attachments/assets/83009cb4-dc64-418a-a5d5-cdbc0f9d96b9)
+
+![three-monkeys-paint-by-numbers-paint-by-numbers-canvas-by-numbers-16x20](https://github.com/user-attachments/assets/4533fe53-b192-4824-89e6-33a016cf4046)
+
+![187494-bribe](https://github.com/user-attachments/assets/b7656564-4b6c-4e68-a04d-cab14fb73818)
+
+![71bu4cBN7CL _AC_UF894,1000_QL80_](https://github.com/user-attachments/assets/080eb20d-ce65-4cc7-b383-162acbe6e025)
+
+
