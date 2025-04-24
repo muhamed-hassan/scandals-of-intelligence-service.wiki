@@ -42,4 +42,8 @@
 
 ![wallpaper2you_434499](https://github.com/user-attachments/assets/d2c47781-c57e-4a00-b840-5abc49e37722)
 
+![18534-2560x1700-desktop-hd-justice-league-background](https://github.com/user-attachments/assets/cf03f9f0-af95-4f51-b917-0adb23fe469a)
+
+![1337616](https://github.com/user-attachments/assets/5a3b7398-bf11-4fd1-9610-97c67cb6c173)
+
 ![wp5401247](https://github.com/muhamed-hassan/safe_planet/assets/17825804/1c0bb94c-566e-401b-8a29-fb7e972a7618)
