@@ -4,6 +4,10 @@
 
 ![F201207DC53](https://github.com/user-attachments/assets/984a7a9d-65ea-45e3-8cd5-0a8e64655454)
 
+![varun-gaba-O_H7BlvtZ8Y-unsplash-ret-2048x1362](https://github.com/user-attachments/assets/97e20686-91c6-46db-8518-c49021e0e196)
+
+![041119-41-History-Hindutva-India-Nationalism-Religion](https://github.com/user-attachments/assets/45ee3863-9c3b-4d80-a3a0-56a34e9a7e90)
+
 ![-1x-1](https://github.com/muhamed-hassan/safe_planet/assets/17825804/42f30634-c389-4e8c-959c-1d9abf792a79)
 
 ![steal-computer-data-businessman-thief-the-data-from-laptop-cyber-crime-and-fraud-online-concept-illustration-vector](https://github.com/user-attachments/assets/1fa269e1-afb8-42b0-8d2d-6cadd31db93c)
